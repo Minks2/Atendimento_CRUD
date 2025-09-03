@@ -1,6 +1,6 @@
 # Microsserviço de Atendimento ao Cliente
 
-Projeto desenvolvido para a disciplina de [Nome da Disciplina], com o objetivo de criar uma API REST para um sistema de atendimento ao cliente, utilizando uma arquitetura de microsserviços e banco de dados NoSQL.
+Projeto desenvolvido para a disciplina de Microserviços, com o objetivo de criar uma API REST para um sistema de atendimento ao cliente, utilizando uma arquitetura de microsserviços e banco de dados NoSQL.
 
 ## Tecnologias Utilizadas
 
@@ -19,7 +19,7 @@ Para executar este projeto, é necessário ter o **Docker** e o **Docker Compose
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+    git clone https://github.com/Minks2/Atendimento_CRUD.git
     cd seu-repositorio
     ```
 
