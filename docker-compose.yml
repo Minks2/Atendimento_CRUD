@@ -1,0 +1,27 @@
+
+services:
+  # Serviço da nossa API
+  api:
+    build: . # Constrói a imagem a partir do Dockerfile na pasta atual
+    container_name: microsservico-api
+    ports:
+      - "3000:3000" # Mapeia a porta 3000 do host para a 3000 do container
+    volumes:
+      - ./src:/app/src # Mapeia a pasta 'src' para o container para live reload
+    environment:
+      # A URI do MongoDB aponta para o serviço 'mongo' da rede do Docker Compose
+      MONGO_URI: mongodb://mongo:27017/atendimento-db
+    depends_on:
+      - mongo # Garante que o serviço do mongo inicie antes da API
+
+  # Serviço do MongoDB
+  mongo:
+    image: mongo:latest # Usa a imagem oficial do MongoDB
+    container_name: mongodb-atendimento
+    ports:
+      - "27017:27017" # Mapeia a porta do MongoDB para o host
+    volumes:
+      - mongo-data:/data/db # Persiste os dados do banco
+
+volumes:
+  mongo-data:
